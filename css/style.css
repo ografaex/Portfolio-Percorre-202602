@@ -1,0 +1,1016 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Special+Elite&display=swap');
+
+/*
+    O asterisco seleciona todos os elementos do HTML.
+
+    O border-box faz com que o padding e a borda sejam
+    considerados dentro da largura do elemento.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+
+    /* Faz a rolagem acontecer suavemente ao clicar no menu. */
+    scroll-behavior: smooth;
+
+    /* Evita que o header esconda os títulos das seções. */
+    scroll-padding-top: 100px;
+}
+
+
+body {
+    margin: 0;
+
+    background-color: #06162B;
+    color: #F2E9D8;
+
+    font-family: "Courier New", monospace;
+
+    /* Espaçamento entre as linhas de texto. */
+    line-height: 1.6;
+}
+
+
+a {
+    /* Faz o link utilizar a mesma cor do elemento em que está. */
+    color: inherit;
+
+    /* Retira o sublinhado padrão dos links. */
+    text-decoration: none;
+}
+
+
+/*
+    O container limita a largura do conteúdo.
+
+    A largura de 90% deixa um espaço nas laterais da tela.
+    O max-width impede que ele ultrapasse 1100 pixels.
+    O margin auto centraliza o elemento horizontalmente.
+*/
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+
+/* HEADER */
+
+
+.topo {
+
+    /*
+        O position sticky faz o header continuar visível
+        quando o usuário rolar a página para baixo.
+
+        O top: 0 determina que ele fique no topo da tela.
+
+        O z-index define a ordem dos elementos.
+        Neste caso, mantém o header na frente do conteúdo.
+    */
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    background-color: #06162B;
+
+    border-bottom: 5px solid #47a6ff;
+}
+
+
+.topo-conteudo {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+    padding: 22px 0;
+}
+
+
+.logo {
+    font-family: "Special Elite", "Courier New", monospace;
+
+    font-size: 29px;
+    font-weight: bold;
+}
+
+
+/* A vírgula permite aplicar o mesmo estilo em vários elementos. */
+
+.logo span,
+.ponto,
+.inicio h1 span {
+    color: #8FB3C7;
+}
+
+
+.menu {
+    display: flex;
+
+    /* Permite que os links quebrem de linha se não couberem. */
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 23px;
+}
+
+
+.menu a {
+    font-size: 14px;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+}
+
+
+/* Botão de contato do menu */
+
+.menu .botao-contato {
+    background-color: #8FB3C7;
+    color: #06162B;
+
+    padding: 10px 17px;
+
+    border-radius: 9px;
+}
+
+
+/* hover aplica um estilo quando o mouse passa sobre o elemento. */
+
+.menu .botao-contato:hover {
+    background-color: #F2E9D8;
+    color: #06162B;
+}
+
+
+.menu a:hover,
+.rodape a:hover {
+    color: #8FB3C7;
+}
+
+
+
+/* INICIO */
+
+
+.inicio {
+    padding: 100px 0 105px;
+
+    background-color: #0B2A4A;
+
+    /*
+        O radial-gradient cria uma pequena bolinha.
+
+        O background-size define o tamanho da área em que
+        essa bolinha será repetida.
+
+        Assim, conseguimos criar um fundo pontilhado
+        sem precisar utilizar uma imagem.
+    */
+
+    background-image: radial-gradient(rgba(143, 179, 199, 0.12) 1px, transparent 1px);
+
+    background-size: 9px 9px;
+}
+
+
+.inicio-conteudo {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 65px;
+}
+
+
+.inicio-texto {
+
+    /* Permite que o texto ocupe o espaço disponível. */
+    flex: 1;
+
+    /* Executa a animação aparecer durante 0.7 segundos. */
+    animation: aparecer 2.0s ease;
+}
+
+
+.boas-vindas {
+    margin: 0 0 15px;
+
+    color: #8FB3C7;
+
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+}
+
+
+/* Fonte com aparência de máquina de escrever */
+
+.inicio h1,
+.secao h2 {
+    font-family: "Special Elite", "Courier New", monospace;
+}
+
+
+.inicio h1 {
+    margin: 0 0 12px;
+
+    font-size: 82px;
+    line-height: 1.08;
+
+    /* Diminui o espaçamento entre as letras. */
+    letter-spacing: -2px;
+}
+
+
+.inicio h2 {
+    font-size: 23px;
+    font-weight: 600;
+
+    margin: 0 0 18px;
+}
+
+
+.texto-digitado {
+    color: #8FB3C7;
+
+    font-family: "Courier New", monospace;
+    font-size: 17px;
+
+    /* Reserva um espaço para o texto que será digitado. */
+    min-height: 28px;
+}
+
+
+/*
+    A animação piscar é aplicada ao traço do cursor.
+
+    Infinite faz com que ela continue se repetindo.
+*/
+
+.cursor {
+    animation: piscar 0.8s infinite;
+}
+
+
+.descricao {
+    max-width: 540px;
+
+    font-size: 15px;
+    color: #D4E0E8;
+
+    margin: 22px 0 32px;
+}
+
+
+.botao {
+
+    /*
+        O inline-block permite definir padding no link
+        sem fazer com que ele ocupe toda a largura da tela.
+    */
+
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    background-color: #8FB3C7;
+    color: #06162B;
+
+    border: 0;
+    border-radius: 8px;
+
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    /*
+        Transition faz com que as mudanças de cor
+        e posição aconteçam suavemente.
+    */
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+
+.botao:hover {
+    background-color: #F2E9D8;
+
+    /* Move o elemento 3 pixels para cima. */
+    transform: translateY(-3px);
+}
+
+
+
+/* FOTO DE PERFIL */
+
+
+.inicio-foto {
+    width: 320px;
+
+    /* Evita que a foto diminua demais dentro do Flexbox. */
+    flex-shrink: 0;
+
+    padding: 10px;
+
+    border: 2px solid #8FB3C7;
+    border-radius: 16px;
+
+    /* Inclina a foto em 2 graus, lembrando uma foto impressa. */
+    transform: rotate(2deg);
+}
+
+
+.foto-perfil {
+    display: block;
+
+    width: 100%;
+    height: 375px;
+
+    /*
+        Object-fit cover faz a imagem preencher o espaço
+        disponível sem ficar esticada ou deformada.
+    */
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+
+
+/* SEÇÕES */
+
+
+/* Classe utilizada em várias seções para manter o espaçamento. */
+
+.secao {
+    padding: 80px 0;
+}
+
+
+.secao h2 {
+    font-size: 40px;
+
+    margin: 0 0 32px;
+    padding-bottom: 13px;
+
+    /* Linha dupla inspirada nos títulos de jornais antigos. */
+    border-bottom: 3px double #8FB3C7;
+}
+
+
+
+/* SOBRE MIM */
+
+
+.sobre {
+    background-color: #06162B;
+
+    padding-bottom: 65px;
+}
+
+
+.sobre-texto {
+    max-width: 780px;
+
+    color: #D4E0E8;
+
+    font-size: 16px;
+}
+
+
+.sobre-texto p {
+    margin: 0 0 18px;
+}
+
+
+
+/* CURSOS */
+
+
+.cursos {
+    background-color: #0B2A4A;
+}
+
+
+.lista-cursos {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 22px;
+}
+
+
+.card-curso {
+
+    /*
+        Flex possui três valores:
+
+        1: permite que o card cresça.
+        1: permite que o card diminua.
+        290px: tamanho inicial do card.
+
+        Com o flex-wrap, os cards passam para outra linha
+        quando não houver espaço suficiente.
+    */
+
+    flex: 1 1 290px;
+
+    background-color: #06162B;
+
+    border: 1px solid #1D4D7A;
+    border-radius: 7px;
+
+    /* Impede que a imagem ultrapasse as bordas do card. */
+    overflow: hidden;
+
+    transition: transform 0.2s;
+}
+
+
+.card-curso:hover {
+    transform: translateY(-5px);
+}
+
+
+.imagem-curso {
+    display: block;
+
+    width: 100%;
+    height: 170px;
+
+    object-fit: cover;
+}
+
+
+.curso-texto {
+    padding: 23px;
+}
+
+
+.curso-texto h3 {
+    font-size: 17px;
+
+    margin: 0 0 14px;
+}
+
+
+.curso-texto h3 i {
+    color: #8FB3C7;
+
+    margin-right: 7px;
+}
+
+
+.curso-texto p {
+    color: #C3D1DF;
+    font-size: 14px;
+
+    margin: 7px 0;
+}
+
+
+.curso-rodape {
+    margin-top: 25px;
+    padding-top: 15px;
+
+    border-top: 1px solid #1D4D7A;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 8px;
+
+    font-size: 13px;
+}
+
+
+.curso-rodape a,
+.situacao {
+    color: #8FB3C7;
+
+    font-weight: bold;
+}
+
+
+.curso-rodape a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* SKILLS */
+
+
+.skills {
+    background-color: #06162B;
+}
+
+
+.lista-skills {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+}
+
+
+.card-skill {
+    flex: 1 1 210px;
+
+    padding: 25px 22px;
+
+    background-color: #0B2A4A;
+
+    border: 1px solid #1D4D7A;
+    border-radius: 7px;
+
+    transition: transform 0.2s;
+}
+
+
+.card-skill:hover {
+    transform: translateY(-4px);
+}
+
+
+/*
+    Os ícones do Bootstrap Icons funcionam como fontes.
+
+    Por isso, utilizamos font-size para alterar o tamanho
+    e color para alterar a cor.
+
+    Este estilo é aplicado aos elementos i que estão
+    dentro dos cards de skills.
+*/
+
+.card-skill i {
+    font-size: 52px;
+    color: #8FB3C7;
+}
+
+
+.card-skill h3 {
+    font-size: 20px;
+
+    margin: 12px 0 8px;
+}
+
+
+.card-skill p {
+    color: #C3D1DF;
+
+    font-size: 14px;
+
+    /* Mantém uma altura mínima para organizar os textos dos cards. */
+    min-height: 67px;
+}
+
+
+.nivel {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    background-color: #1D4D7A;
+    color: #F2E9D8;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+}
+
+
+
+/* CONTATOS */
+
+
+.contato {
+    background-color: #0B2A4A;
+}
+
+
+.contato h2 {
+    text-align: center;
+}
+
+
+/*
+    O display flex coloca os cards lado a lado.
+
+    O flex-wrap permite que os cards passem
+    para a próxima linha.
+
+    O justify-content center centraliza os cards,
+    incluindo o último card do WhatsApp.
+*/
+
+.contato-conteudo {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 18px;
+}
+
+
+.card-contato {
+
+    /* Cada card ocupa 48% do espaço, formando duas colunas. */
+    width: 48%;
+    min-height: 105px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+
+    padding: 20px;
+
+    background-color: #1D4D7A;
+
+    /* Fundo pontilhado dos cards de contato. */
+    background-image: radial-gradient(rgba(242, 233, 216, 0.15) 1px, transparent 1px);
+
+    background-size: 7px 7px;
+
+    border: 1px solid #8FB3C7;
+    border-radius: 9px;
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+
+.card-contato:hover {
+    background-color: #0B2A4A;
+
+    transform: translateY(-3px);
+}
+
+
+/* Tamanho dos ícones das redes sociais */
+
+.card-contato i {
+    font-size: 48px;
+
+    color: #F2E9D8;
+
+    /* Impede que o ícone diminua quando o texto ocupar mais espaço. */
+    flex-shrink: 0;
+}
+
+
+.contato-texto {
+    min-width: 0;
+
+    /* Permite quebrar textos grandes para não ultrapassar o card. */
+    overflow-wrap: anywhere;
+}
+
+
+.contato-texto h3 {
+    font-size: 23px;
+
+    margin: 0;
+}
+
+
+.contato-texto p {
+    font-size: 15px;
+
+    margin: 0;
+}
+
+
+
+/* FOOTER */
+
+
+.rodape {
+    background-color: #06162B;
+
+    border-top: 3px double #8FB3C7;
+}
+
+
+/*
+    O rodapé possui três partes:
+    apresentação, menu e redes sociais.
+
+    O space-between distribui o espaço entre essas partes.
+*/
+
+.rodape-conteudo {
+    padding: 45px 0 35px;
+
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 35px;
+}
+
+
+.rodape-texto {
+    max-width: 340px;
+}
+
+
+.rodape-texto p {
+    color: #C3D1DF;
+
+    font-size: 14px;
+}
+
+
+.rodape h3 {
+    font-size: 17px;
+
+    margin: 0 0 14px;
+}
+
+
+.rodape-menu {
+    display: flex;
+
+    /* Faz os links ficarem um embaixo do outro. */
+    flex-direction: column;
+
+    gap: 8px;
+
+    font-size: 14px;
+}
+
+
+.icones-rodape {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+.icones-rodape a {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    border: 1px solid #1D4D7A;
+    border-radius: 7px;
+
+    font-size: 21px;
+}
+
+
+.rodape-final {
+    border-top: 1px solid #1D4D7A;
+
+    text-align: center;
+
+    padding: 20px 0;
+
+    color: #8FB3C7;
+
+    font-size: 13px;
+}
+
+
+.rodape-final p {
+    margin: 0;
+}
+
+
+
+/* ANIMAÇÕES */
+
+
+/*
+    O @keyframes é utilizado para criar as etapas
+    de uma animação no CSS.
+
+    Opacity controla a transparência:
+
+    1 = totalmente visível.
+    0 = totalmente invisível.
+
+    Alternando entre os dois valores,
+    conseguimos criar o efeito do cursor piscando.
+*/
+
+@keyframes piscar {
+
+    0%, 49% {
+        opacity: 1;
+    }
+
+    50%, 100% {
+        opacity: 0;
+    }
+
+}
+
+
+/*
+    From representa o início da animação.
+    To representa o final.
+
+    Neste caso, o elemento começa transparente e
+    12 pixels abaixo da sua posição original.
+
+    Depois, aparece e volta à posição normal.
+*/
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+
+/* RESPONSIVIDADE */
+
+
+/*
+    O @media permite aplicar estilos dependendo
+    do tamanho da tela.
+
+    As alterações abaixo só funcionam quando
+    a largura da tela for de até 800 pixels.
+
+    Assim, podemos manter o layout horizontal
+    no computador e vertical no celular.
+*/
+
+@media (max-width: 800px) {
+
+    .inicio-conteudo {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .inicio {
+        padding: 75px 0;
+    }
+
+
+    .inicio h1 {
+        font-size: 66px;
+    }
+
+
+    .inicio-foto {
+        width: 100%;
+        max-width: 310px;
+
+        margin: auto;
+
+        /* Retira a inclinação da foto nas telas menores. */
+        transform: none;
+    }
+
+
+    .foto-perfil {
+        height: 310px;
+    }
+
+
+    .card-skill {
+        flex: 1 1 210px;
+    }
+
+
+    .card-contato {
+        width: 100%;
+    }
+
+
+    .rodape-conteudo {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* Ajustes para celulares menores, com até 520 pixels de largura. */
+
+@media (max-width: 520px) {
+
+    .topo-conteudo {
+        flex-direction: column;
+
+        gap: 13px;
+    }
+
+
+    .menu {
+        justify-content: center;
+
+        gap: 10px 16px;
+    }
+
+
+    .menu a {
+        font-size: 12px;
+    }
+
+
+    .inicio h1 {
+        font-size: 53px;
+    }
+
+
+    .inicio h2 {
+        font-size: 19px;
+    }
+
+
+    .texto-digitado {
+        font-size: 13px;
+    }
+
+
+    .secao {
+        padding: 62px 0;
+    }
+
+
+    .secao h2 {
+        font-size: 31px;
+    }
+
+
+    .card-contato {
+        width: 100%;
+
+        gap: 15px;
+        padding: 15px;
+    }
+
+
+    .card-contato i {
+        font-size: 40px;
+    }
+
+
+    .contato-texto h3 {
+        font-size: 20px;
+    }
+
+
+    .contato-texto p {
+        font-size: 14px;
+    }
+
+
+    /* O header ocupa mais espaço vertical no celular. */
+
+    html {
+        scroll-padding-top: 185px;
+    }
+
+
+    .rodape-conteudo {
+        flex-direction: column;
+
+        gap: 28px;
+    }
+
+}

@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Rafael Sousa, estudante de Desenvolvimento Web.">
+
+    <title>Rafael Sousa | Portfólio</title>
+
+    <!-- Bootstrap Icons: biblioteca que permite utilizar ícones prontos no site. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="imagens/favicon pingu.png">
+</head>
+
+<body>
+
+    <!-- header -->
+    <header class="topo">
+        <div class="container topo-conteudo">
+
+            <a href="#inicio" class="logo">rafael<span>_</span></a>
+
+            <nav class="menu">
+                <a href="#inicio">início</a>
+                <a href="#sobre">sobre</a>
+                <a href="#cursos">cursos</a>
+                <a href="#skills">skills</a>
+                <a href="#contato" class="botao-contato">contato</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- inicio -->
+        <section id="inicio" class="inicio">
+            <div class="container inicio-conteudo">
+
+                <div class="inicio-texto">
+
+                    <p class="boas-vindas">bem-vindo ao meu portfólio</p>
+
+                    <h1>
+                        olá,
+                        <br>
+                        mundo<span>!</span>
+                    </h1>
+
+                    <h2>Eu sou o Rafael Sousa.</h2>
+
+                    <!--
+                        O &gt; representa o sinal de maior (>).
+
+                        O primeiro span começa vazio e possui um id.
+                        O JavaScript utiliza esse id para encontrar o elemento
+                        e colocar uma letra de cada vez dentro dele.
+
+                        O segundo span representa o cursor de digitação.
+                        A classe cursor é utilizada no CSS para fazê-lo piscar.
+                    -->
+
+                    <p class="texto-digitado">
+                        &gt; <span id="texto-digitando"></span><span class="cursor">|</span>
+                    </p>
+
+                    <p class="descricao">
+                        Estudo Desenvolvimento Web no Instituto Percorre.
+                        Este portfólio mostra um pouco de quem eu sou e
+                        do que venho aprendendo com HTML,
+                        CSS e JavaScript.
+                    </p>
+
+                    <a href="#sobre" class="botao">me conheça melhor</a>
+
+                </div>
+
+
+                <div class="inicio-foto">
+
+                    <img src="https://media.discordapp.net/attachments/1003038602613227653/1569523835982713003/335A380B-635C-4822-82D7-F09B7258772A.png?ex=6b101cba&is=6b0ecb3a&hm=c7df4d77fe2a327a9b8d7ef0acac69a859e2ea35f95adb50488ec1317d708d61&format=webp&quality=lossless&width=768&height=1024" alt="foto de perfil" class="foto-perfil">
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- sobre mim -->
+        <section id="sobre" class="secao sobre">
+            <div class="container">
+
+                <h2>sobre mim<span class="ponto">.</span></h2>
+
+                <div class="sobre-texto">
+
+                    <p>
+                        Estou cursando o Ensino Médio e estudo Desenvolvimento Web no
+                        Instituto Percorre. Nesse curso, comecei a criar páginas com HTML,
+                        conheci o CSS e estou dando meus primeiros passos em JavaScript.
+                    </p>
+
+                    <p>
+                        Gosto de perceber como uma ideia simples pode se transformar
+                        em uma página na internet. Quero continuar praticando e
+                        aprendendo a criar projetos cada vez melhores.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- cursos -->
+        <section id="cursos" class="secao cursos">
+            <div class="container">
+
+                <h2>meus cursos<span class="ponto">.</span></h2>
+
+                <div class="lista-cursos">
+
+
+                    <!-- desenvolvimento web -->
+                    <div class="card-curso">
+
+                        <img src="https://institutopercorre.org.br/wp-content/uploads/2026/05/hero-apoie.jpg" alt="Instituto Percorre" class="imagem-curso">
+
+                        <div class="curso-texto">
+
+                            <h3>
+                                <i class="bi bi-laptop"></i>
+                                Desenvolvimento Web
+                            </h3>
+
+                            <p>Instituto Percorre</p>
+                            <p>HTML, CSS e introdução ao JavaScript.</p>
+
+                            <div class="curso-rodape">
+
+                                <span>300 horas</span>
+
+                                <span class="situacao">em formação</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- curso de moda -->
+                    <div class="card-curso">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1_Q4gZVW-Nnt1l__397uvJN-xzhGVyTHWzV9tf7LATrnff8uC72KJnOA&s=10" alt="Moda para o Futuro" class="imagem-curso">
+
+                        <div class="curso-texto">
+
+                            <h3>
+                                <i class="bi bi-book"></i>
+                                Moda para o Futuro
+                            </h3>
+
+                            <p>Escola da Inteligência</p>
+                            <p>Certificado disponível para visualizar.</p>
+
+                            <div class="curso-rodape">
+
+                                <span>40 horas</span>
+
+                                <a href="certificados/moda-para-o-futuro.pdf" target="_blank" rel="noopener noreferrer">
+                                    ver certificado
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- programação básica -->
+                    <div class="card-curso">
+
+                        <img src="https://ticoopbrasil.coop.br/wp-content/uploads/2024/10/O-Que-E-Programacao.jpg.webp" alt="Programação Básica" class="imagem-curso">
+
+                        <div class="curso-texto">
+
+                            <h3>
+                                <i class="bi bi-code-square"></i>
+                                Programação Básica
+                            </h3>
+
+                            <p>Escola da Inteligência</p>
+                            <p>Certificado disponível para visualizar.</p>
+
+                            <div class="curso-rodape">
+
+                                <span>40 horas</span>
+
+                                <a href="certificados/programacao-basica.pdf" target="_blank" rel="noopener noreferrer">
+                                    ver certificado
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- skills -->
+        <section id="skills" class="secao skills">
+            <div class="container">
+
+                <h2>minhas skills<span class="ponto">.</span></h2>
+
+                <div class="lista-skills">
+
+                    <div class="card-skill">
+
+                        <i class="bi bi-filetype-html"></i>
+
+                        <h3>HTML</h3>
+
+                        <p>Estrutura de páginas, textos, imagens e links.</p>
+
+                        <span class="nivel">básico</span>
+
+                    </div>
+
+
+                    <div class="card-skill">
+
+                        <i class="bi bi-filetype-css"></i>
+
+                        <h3>CSS</h3>
+
+                        <p>Cores, fontes, espaçamento e Flexbox.</p>
+
+                        <span class="nivel">básico</span>
+
+                    </div>
+
+
+                    <div class="card-skill">
+
+                        <i class="bi bi-filetype-js"></i>
+
+                        <h3>JavaScript</h3>
+
+                        <p>Primeiros passos com variáveis e funções.</p>
+
+                        <span class="nivel">iniciante</span>
+
+                    </div>
+
+
+                    <div class="card-skill">
+
+                        <i class="bi bi-translate"></i>
+
+                        <h3>Idiomas</h3>
+
+                        <p>Inglês básico e espanhol básico.</p>
+
+                        <span class="nivel">básico</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- contato -->
+        <section id="contato" class="secao contato">
+            <div class="container">
+
+                <h2>entre em contato<span class="ponto">.</span></h2>
+
+                <div class="contato-conteudo">
+
+                    <!--
+                        Utilizei a tag a no lugar de uma div para que
+                        todo o card possa ser clicado.
+                        Os ícones são do Bootstrap Icons.
+                    -->
+
+
+                    <!-- E-mail -->
+
+                    <a href="mailto:rafael22.samorim@gmail.com" class="card-contato">
+
+                        <i class="bi bi-envelope-fill"></i>
+
+                        <div class="contato-texto">
+
+                            <h3>E-mail</h3>
+
+                            <p>rafael22.samorim@gmail.com</p>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/ografaex" target="_blank" rel="noopener noreferrer" class="card-contato">
+
+                        <i class="bi bi-github"></i>
+
+                        <div class="contato-texto">
+
+                            <h3>GitHub</h3>
+
+                            <p>ografaex</p>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/rafaelsousaamorimrodrigues/" target="_blank" rel="noopener noreferrer" class="card-contato">
+
+                        <i class="bi bi-linkedin"></i>
+
+                        <div class="contato-texto">
+
+                            <h3>LinkedIn</h3>
+
+                            <p>Rafael Sousa Amorim Rodrigues</p>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/og.rafaex" target="_blank" rel="noopener noreferrer" class="card-contato">
+
+                        <i class="bi bi-instagram"></i>
+
+                        <div class="contato-texto">
+
+                            <h3>Instagram</h3>
+
+                            <p>@og.rafaex</p>
+
+                        </div>
+
+                    </a>
+
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/5511988448276" target="_blank" rel="noopener noreferrer" class="card-contato">
+
+                        <i class="bi bi-whatsapp"></i>
+
+                        <div class="contato-texto">
+
+                            <h3>WhatsApp</h3>
+
+                            <p>Chamar no WhatsApp</p>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- footer -->
+    <footer class="rodape">
+        <div class="container">
+
+            <div class="rodape-conteudo">
+
+                <!-- apresentação -->
+                <div class="rodape-texto">
+
+                    <a href="#inicio" class="logo">rafael<span>_</span></a>
+
+                    <p>Estudante de Desenvolvimento Web no Instituto Percorre.</p>
+
+                </div>
+
+
+                <!-- menu do rodapé -->
+                <div class="rodape-menu">
+
+                    <h3>Menu</h3>
+
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#cursos">Cursos</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contato">Contato</a>
+
+                </div>
+
+
+                <!-- redes sociais -->
+                <div class="rodape-redes">
+
+                    <h3>Redes</h3>
+
+                    <div class="icones-rodape">
+
+                        <!--
+                            aria-label dá um nome ao elemento para leitores de tela.
+
+                            Como esses links possuem apenas ícones, o atributo
+                            ajuda a identificar qual rede social será aberta.
+
+                            O texto do aria-label não aparece visualmente.
+
+                            ACESSIBILIDADE: o atributo aria-label é importante para pessoas com deficiência visual.
+                        -->
+
+                        <a href="https://github.com/ografaex" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/rafaelsousaamorimrodrigues/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/og.rafaex" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="https://wa.me/5511988448276" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="rodape-final">
+
+                <p>© 2026 Rafael Sousa. Portfólio desenvolvido com HTML, CSS e JavaScript.</p>
+
+            </div>
+
+        </div>
+    </footer>
+ 
+    <script src="js/script.js"></script>
+
+</body>
+</html>
